@@ -272,6 +272,19 @@
   ],
   "changelog": [
     {
+      "version": "1.31.5",
+      "date": "2026-12-10",
+      "title": "Widget: traduceri complete în toate cele șase limbi (inclusiv română)",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Am corectat o eroare care afișa în italiană, în toate limbile, elementele din catalog (materiale, geam, culori, feronerie, accesorii)",
+        "Widgetul vorbește acum și română în toate părțile sale, inclusiv în parcursul ghidat",
+        "Cotele de TVA, numele accesoriilor și textele de accesibilitate sunt traduse în limba vizitatorului",
+        "Verificări automate împiedică textele lipsă sau rămase într-o altă limbă"
+      ]
+    },
+    {
       "version": "1.31.4",
       "date": "2026-11-01",
       "title": "Widget încorporat: fără blocări neașteptate pe site-urile clienților",

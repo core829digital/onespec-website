@@ -272,6 +272,19 @@
   ],
   "changelog": [
     {
+      "version": "1.31.5",
+      "date": "2026-12-10",
+      "title": "Widget: vollständige Übersetzungen in allen sechs Sprachen (auch Rumänisch)",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Ein Fehler behoben, durch den Katalogeinträge (Materialien, Verglasung, Farben, Beschläge, Zubehör) in allen Sprachen auf Italienisch erschienen",
+        "Das Widget spricht jetzt durchgehend auch Rumänisch, einschließlich des geführten Ablaufs",
+        "MwSt.-Sätze, Zubehörnamen und Barrierefreiheitstexte sind in die Sprache des Besuchers übersetzt",
+        "Automatische Prüfungen verhindern fehlende oder in einer anderen Sprache belassene Texte"
+      ]
+    },
+    {
       "version": "1.31.4",
       "date": "2026-11-01",
       "title": "Eingebettetes Widget: keine plötzlichen Sperren mehr auf Kundenseiten",

@@ -272,6 +272,19 @@
   ],
   "changelog": [
     {
+      "version": "1.31.5",
+      "date": "2026-12-10",
+      "title": "Widget: volledige vertalingen in alle zes talen (ook Roemeens)",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Een fout opgelost waardoor cataloguspunten (materialen, beglazing, kleuren, beslag, accessoires) in elke taal in het Italiaans verschenen",
+        "De widget spreekt nu ook overal Roemeens, inclusief het begeleide traject",
+        "Btw-tarieven, accessoirenamen en toegankelijkheidsteksten zijn vertaald in de taal van de bezoeker",
+        "Automatische controles voorkomen ontbrekende teksten of teksten in een andere taal"
+      ]
+    },
+    {
       "version": "1.31.4",
       "date": "2026-11-01",
       "title": "Ingesloten widget: geen plotselinge blokkades meer op klantsites",

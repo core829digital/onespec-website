@@ -272,6 +272,19 @@
   ],
   "changelog": [
     {
+      "version": "1.31.5",
+      "date": "2026-12-10",
+      "title": "Widget: traduzioni complete nelle sei lingue (anche rumeno)",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Corretto un errore per cui le voci del catalogo (materiali, vetri, colori, ferramenta, accessori) comparivano in italiano in tutte le lingue",
+        "Il widget ora parla anche rumeno in ogni sua parte, compreso il percorso guidato",
+        "Aliquote IVA, nomi degli accessori e testi di accessibilità tradotti nella lingua del visitatore",
+        "Controlli automatici che impediscono testi mancanti o lasciati in un'altra lingua"
+      ]
+    },
+    {
       "version": "1.31.4",
       "date": "2026-11-01",
       "title": "Widget incorporato: niente più blocchi improvvisi sui siti dei clienti",

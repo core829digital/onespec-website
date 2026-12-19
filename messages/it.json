@@ -272,6 +272,20 @@
   ],
   "changelog": [
     {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "title": "Audit completo: sicurezza dell'accesso, piattaforma più veloce e Render 3D rifinito",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Sicurezza: aggiornata la libreria di accesso e altre dipendenze (correzioni contro tentativi ripetuti sui codici e sulle password, e altri avvisi noti)",
+        "Più veloce su tablet e telefoni datati: meno codice da scaricare in ogni pagina e nessun salto di layout all'apertura (il menu laterale non sposta più la pagina)",
+        "Render 3D: i traversi dei preventivi appaiono sull'anta, salvataggio dell'immagine ad alta risoluzione, ricostruzione della scena solo a digitazione ferma",
+        "Configuratore guidato: la misura presa dal 3D (anche da foto) torna nei campi del configuratore",
+        "Controllo pagamenti: segnala anche l'anti-bot non attivo e l'indirizzo di accesso mancante"
+      ]
+    },
+    {
       "version": "1.31.5",
       "date": "2026-12-10",
       "title": "Widget: traduzioni complete nelle sei lingue (anche rumeno)",

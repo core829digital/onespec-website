@@ -295,7 +295,6 @@ export function ShaderBackground({ className }: { className?: string }) {
       gl.shaderSource(s, src);
       gl.compileShader(s);
       if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
-        // eslint-disable-next-line no-console
         console.error("ShaderBackground: shader compile error", gl.getShaderInfoLog(s));
       }
       return s;
@@ -307,7 +306,6 @@ export function ShaderBackground({ className }: { className?: string }) {
     gl.attachShader(program, fragmentShader);
     gl.linkProgram(program);
     if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
-      // eslint-disable-next-line no-console
       console.error("ShaderBackground: program link error", gl.getProgramInfoLog(program));
     }
     gl.deleteShader(vertexShader);

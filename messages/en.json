@@ -272,6 +272,20 @@
   ],
   "changelog": [
     {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "title": "Full audit: sign-in security, a faster platform and a polished 3D render",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Security: the sign-in library and other dependencies updated (fixes against repeated guessing of codes and passwords, and other known advisories)",
+        "Faster on older tablets and phones: less code to download on every page and no layout jump on opening (the side menu no longer moves the page)",
+        "3D render: quote bars appear on the leaf, the saved picture is high resolution, the scene is rebuilt only once typing stops",
+        "Guided configurator: the size taken in 3D (also from a photo) comes back into the configurator's fields",
+        "Payment check: also flags an inactive bot check and a missing sign-in address"
+      ]
+    },
+    {
       "version": "1.31.5",
       "date": "2026-12-10",
       "title": "Widget: complete translations in all six languages (Romanian too)",

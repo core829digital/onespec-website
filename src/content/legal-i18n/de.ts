@@ -62,7 +62,8 @@ export const DE: LegalI18nSet = {
         h: "Speicherdauer",
         p: [
           "Kontodaten: für die gesamte Dauer der Geschäftsbeziehung, gelöscht innerhalb von 30 Tagen nach dem Löschantrag.",
-          "Angebotsanfragen, Aktivitätsprotokoll und Sicherheitsprotokolle: gespeichert, solange die Organisation auf der Plattform aktiv ist; derzeit gibt es keine geplante automatische Löschung dieser Daten, die auf Antrag nach dem im Abschnitt „Rechte der betroffenen Person“ beschriebenen Verfahren gelöscht werden.",
+          "Angebotsanfragen und Daten der Kunden der Organisation: gespeichert, solange die Organisation auf der Plattform aktiv ist, und auf Antrag nach dem im Abschnitt „Rechte der betroffenen Person“ beschriebenen Verfahren gelöscht.",
+          "Aktivitätsprotokoll und Sicherheitsprotokolle: automatisch nach 730 Tagen (24 Monate) gelöscht. USt-IdNr.-Prüfungen über VIES: 400 Tage, außer jenen, auf denen ein Angebot mit 0 % innergemeinschaftlicher USt beruht; diese werden mit dem Angebot aufbewahrt. Von Stripe empfangene Zahlungsereignisse: 90 Tage. Nutzungszähler (PDF, WhatsApp, Showroom): 400 Tage. Fingerabdrücke von Karten, die die kostenlose Testphase bereits genutzt haben: 1095 Tage (3 Jahre).",
           "Support-Tickets: Geschlossene Tickets werden mit Nachrichten, internen Notizen und Anhängen 730 Tage (24 Monate) nach der letzten Aktivität automatisch gelöscht; gelöste Tickets ohne weitere Antwort schließen sich nach 7 Tagen von selbst; hochgeladene, aber nie gesendete Dateien werden nach 24 Stunden gelöscht. Dieser Zeitraum dient der Bearbeitung etwaiger Beanstandungen zum geleisteten Support und der Verteidigung von Rechtsansprüchen.",
           "Nachrichten der Seite „Kontakt“: gelöscht 90 Tage nach ihrer Bearbeitung und in jedem Fall innerhalb von 365 Tagen nach Eingang.",
           "Benachrichtigungen in der Anwendung: 365 Tage. Protokoll der gesendeten Service-E-Mails: 90 Tage.",
@@ -255,6 +256,7 @@ export const DE: LegalI18nSet = {
         h: "Funktionaler lokaler Speicher",
         p: [
           "Die Theme-Einstellung (hell/dunkel) wird im Browser über localStorage mit dem Schlüssel „onespec-theme“ gespeichert. Es handelt sich um technische Daten, die das Gerät nicht verlassen.",
+          "Die Wahl, das Seitenmenü geöffnet oder eingeklappt zu lassen, wird im Browser über localStorage mit dem Schlüssel „onespec-sidebar-collapsed“ und in einem technischen Cookie gleichen Namens (ein Jahr) gespeichert, damit die Seite sofort mit dem Menü in der richtigen Breite öffnet. Sie enthält keine personenbezogenen Daten und erfordert keine Einwilligung.",
         ],
       },
       {

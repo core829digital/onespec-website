@@ -272,6 +272,20 @@
   ],
   "changelog": [
     {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "title": "Audit complet : sécurité de la connexion, plateforme plus rapide et rendu 3D affiné",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Sécurité : la bibliothèque de connexion et d'autres dépendances sont mises à jour (correctifs contre les essais répétés sur les codes et les mots de passe, et d'autres avis connus)",
+        "Plus rapide sur les tablettes et téléphones anciens : moins de code à télécharger sur chaque page et aucun saut de mise en page à l'ouverture (le menu latéral ne déplace plus la page)",
+        "Rendu 3D : les traverses des devis apparaissent sur l'ouvrant, l'image enregistrée est en haute résolution, la scène n'est reconstruite qu'une fois la saisie terminée",
+        "Configurateur guidé : la dimension prise en 3D (aussi depuis une photo) revient dans les champs du configurateur",
+        "Contrôle des paiements : signale aussi l'anti-bot inactif et l'adresse de connexion manquante"
+      ]
+    },
+    {
       "version": "1.31.5",
       "date": "2026-12-10",
       "title": "Widget : traductions complètes dans les six langues (roumain compris)",

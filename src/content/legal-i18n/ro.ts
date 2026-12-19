@@ -62,7 +62,8 @@ export const RO: LegalI18nSet = {
         h: "Păstrare",
         p: [
           "Datele contului: pe toată durata relației și șterse în 30 de zile de la cererea de ștergere.",
-          "Cererile de ofertă, registrul de activitate și jurnalele de securitate: păstrate cât timp organizația este activă pe platformă; în prezent nu există o ștergere automată programată a acestor date, care sunt șterse la cerere conform procedurii descrise în secțiunea „Drepturile persoanei vizate”.",
+          "Cererile de ofertă și datele clienților organizației: păstrate cât timp organizația este activă pe platformă și șterse la cerere conform procedurii descrise în secțiunea „Drepturile persoanei vizate”.",
+          "Registrul de activitate și jurnalele de securitate: șterse automat după 730 de zile (24 de luni). Verificările codului de TVA prin VIES: 400 de zile, cu excepția celor pe care se bazează o ofertă cu TVA 0% intracomunitar, păstrate împreună cu oferta. Evenimentele de plată primite de la Stripe: 90 de zile. Contoarele de utilizare (PDF, WhatsApp, showroom): 400 de zile. Amprentele cardurilor care au folosit deja perioada de probă gratuită: 1095 de zile (3 ani).",
           "Tichete de asistență: tichetele închise sunt șterse automat, cu mesaje, note interne și atașamente, la 730 de zile (24 de luni) după ultima activitate; tichetele rezolvate fără alte răspunsuri se închid singure după 7 zile; fișierele încărcate dar netrimise sunt șterse după 24 de ore. Această perioadă servește la gestionarea eventualelor contestații privind asistența oferită și la apărarea unui drept în instanță.",
           "Mesajele din pagina „Contactați-ne”: șterse la 90 de zile după ce au fost gestionate și în orice caz în 365 de zile de la primire.",
           "Notificări în aplicație: 365 de zile. Registrul e-mailurilor de serviciu trimise: 90 de zile.",
@@ -255,6 +256,7 @@ export const RO: LegalI18nSet = {
         h: "Stocare locală funcțională",
         p: [
           "Preferința de temă (luminoasă/întunecată) este salvată în browser prin localStorage cu cheia „onespec-theme”. Este o dată tehnică ce nu părăsește dispozitivul.",
+          "Alegerea de a ține meniul lateral deschis sau restrâns este salvată în browser prin localStorage cu cheia „onespec-sidebar-collapsed” și într-un cookie tehnic cu același nume (un an), astfel încât pagina se deschide imediat cu meniul la lățimea corectă. Nu conține date personale și nu necesită consimțământ.",
         ],
       },
       {

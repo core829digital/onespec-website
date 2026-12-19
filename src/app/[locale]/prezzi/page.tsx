@@ -1,6 +1,6 @@
 import { useTranslations, useLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Reveal, RevealGroup, RevealItem } from "@/components/reveal";
+import { Reveal, RevealGroup } from "@/components/reveal";
 import { PlanCard, type PricingCopy } from "@/components/pricing/plan-card";
 import { PRICING_TIERS_META, SITE } from "@/lib/site-config";
 import type { AppLocale } from "@/i18n/routing";

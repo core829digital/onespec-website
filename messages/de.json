@@ -272,6 +272,20 @@
   ],
   "changelog": [
     {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "title": "Vollständiges Audit: Anmeldesicherheit, schnellere Plattform und ausgefeiltes 3D-Rendering",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Sicherheit: Die Anmelde-Bibliothek und weitere Abhängigkeiten wurden aktualisiert (Korrekturen gegen wiederholtes Raten von Codes und Passwörtern sowie weitere bekannte Hinweise)",
+        "Schneller auf älteren Tablets und Handys: weniger Code pro Seite und kein Layoutsprung beim Öffnen (das Seitenmenü verschiebt die Seite nicht mehr)",
+        "3D-Rendering: Sprossen aus Angeboten erscheinen am Flügel, das gespeicherte Bild ist hochauflösend, die Szene wird erst nach Ende der Eingabe neu aufgebaut",
+        "Geführter Konfigurator: Das im 3D (auch per Foto) genommene Maß kehrt in die Felder des Konfigurators zurück",
+        "Zahlungsprüfung: meldet auch einen inaktiven Bot-Schutz und eine fehlende Anmeldeadresse"
+      ]
+    },
+    {
       "version": "1.31.5",
       "date": "2026-12-10",
       "title": "Widget: vollständige Übersetzungen in allen sechs Sprachen (auch Rumänisch)",

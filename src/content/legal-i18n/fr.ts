@@ -62,7 +62,8 @@ export const FR: LegalI18nSet = {
         h: "Conservation",
         p: [
           "Données du compte : pendant toute la durée de la relation, supprimées dans les 30 jours suivant la demande de suppression.",
-          "Demandes de devis, journal d'activité et journaux de sécurité : conservés tant que l'organisation est active sur la plateforme ; il n'existe pas à ce jour de suppression automatique programmée de ces données, qui sont supprimées sur demande selon la procédure décrite à la section « Droits de la personne concernée ».",
+          "Demandes de devis et données des clients de l'organisation : conservées tant que l'organisation est active sur la plateforme et supprimées sur demande selon la procédure décrite à la section « Droits de la personne concernée ».",
+          "Journal d'activité et journaux de sécurité : supprimés automatiquement après 730 jours (24 mois). Vérifications du numéro de TVA via VIES : 400 jours, sauf celles sur lesquelles repose un devis à 0 % de TVA intracommunautaire, conservées avec le devis. Événements de paiement reçus de Stripe : 90 jours. Compteurs d'utilisation (PDF, WhatsApp, showroom) : 400 jours. Empreintes des cartes ayant déjà utilisé l'essai gratuit : 1095 jours (3 ans).",
           "Tickets d'assistance : les tickets clos sont supprimés automatiquement, avec messages, notes internes et pièces jointes, 730 jours (24 mois) après la dernière activité ; les tickets résolus sans autre réponse se ferment d'eux-mêmes après 7 jours ; les fichiers téléversés mais jamais envoyés sont supprimés après 24 heures. Cette durée sert à gérer d'éventuelles contestations sur l'assistance fournie et à défendre un droit en justice.",
           "Messages de la page « Nous contacter » : supprimés 90 jours après leur traitement et en tout cas dans les 365 jours suivant leur réception.",
           "Notifications dans l'application : 365 jours. Journal des e-mails de service envoyés : 90 jours.",
@@ -255,6 +256,7 @@ export const FR: LegalI18nSet = {
         h: "Stockage local fonctionnel",
         p: [
           "La préférence de thème (clair/sombre) est enregistrée dans le navigateur via localStorage avec la clé « onespec-theme ». C'est une donnée technique qui ne quitte pas l'appareil.",
+          "Le choix de garder le menu latéral ouvert ou réduit est enregistré dans le navigateur via localStorage avec la clé « onespec-sidebar-collapsed » et dans un cookie technique du même nom (un an), afin que la page s'ouvre aussitôt avec le menu à la bonne largeur. Il ne contient aucune donnée personnelle et ne nécessite pas de consentement.",
         ],
       },
       {

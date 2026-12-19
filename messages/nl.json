@@ -272,6 +272,20 @@
   ],
   "changelog": [
     {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "title": "Volledige audit: inlogbeveiliging, een sneller platform en een verfijnde 3D-render",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Beveiliging: de inlogbibliotheek en andere afhankelijkheden zijn bijgewerkt (verbeteringen tegen herhaald raden van codes en wachtwoorden en andere bekende meldingen)",
+        "Sneller op oudere tablets en telefoons: minder code per pagina en geen layoutsprong bij het openen (het zijmenu verschuift de pagina niet meer)",
+        "3D-render: tussenstijlen uit offertes verschijnen op de vleugel, het opgeslagen beeld is hoge resolutie, de scène wordt pas herbouwd als het typen stopt",
+        "Begeleide configurator: de in 3D (ook via foto) genomen maat komt terug in de velden van de configurator",
+        "Betalingscontrole: meldt ook een inactieve botcontrole en een ontbrekend inlogadres"
+      ]
+    },
+    {
       "version": "1.31.5",
       "date": "2026-12-10",
       "title": "Widget: volledige vertalingen in alle zes talen (ook Roemeens)",

@@ -272,6 +272,20 @@
   ],
   "changelog": [
     {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "title": "Audit complet: securitatea autentificării, platformă mai rapidă și randare 3D rafinată",
+      "tag": "Miglioramento",
+      "channel": "prodotto",
+      "items": [
+        "Securitate: biblioteca de autentificare și alte dependențe au fost actualizate (remedieri împotriva încercărilor repetate asupra codurilor și parolelor și alte avertismente cunoscute)",
+        "Mai rapid pe tablete și telefoane mai vechi: mai puțin cod de descărcat pe fiecare pagină și fără salt de aspect la deschidere (meniul lateral nu mai mută pagina)",
+        "Randare 3D: traversele din oferte apar pe canat, imaginea salvată este în rezoluție înaltă, scena se reconstruiește doar când se oprește tastarea",
+        "Configurator ghidat: dimensiunea luată în 3D (și din fotografie) revine în câmpurile configuratorului",
+        "Controlul plăților: semnalează și protecția anti-bot inactivă și adresa de autentificare lipsă"
+      ]
+    },
+    {
       "version": "1.31.5",
       "date": "2026-12-10",
       "title": "Widget: traduceri complete în toate cele șase limbi (inclusiv română)",

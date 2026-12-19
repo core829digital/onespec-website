@@ -62,7 +62,8 @@ export const EN: LegalI18nSet = {
         h: "Retention",
         p: [
           "Account data: for the whole duration of the relationship, deleted within 30 days of the deletion request.",
-          "Quote requests, activity log and security logs: kept for as long as the organisation is active on the platform; there is currently no scheduled automatic deletion of these data, which are deleted on request following the procedure described in the «Data subject rights» section.",
+          "Quote requests and the data of the organisation's customers: kept for as long as the organisation is active on the platform and deleted on request following the procedure described in the «Data subject rights» section.",
+          "Activity log and security logs: deleted automatically after 730 days (24 months). VAT number checks through VIES: 400 days, except those on which an intra-EU 0% VAT quote relies, which are kept with the quote. Payment events received from Stripe: 90 days. Usage counters (PDF, WhatsApp, showroom): 400 days. Fingerprints of cards that have already used the free trial: 1095 days (3 years).",
           "Support tickets: closed tickets are deleted automatically, with messages, internal notes and attachments, 730 days (24 months) after the last activity; resolved tickets with no further replies close by themselves after 7 days; files uploaded but never sent are deleted after 24 hours. This period serves to handle any disputes about the support provided and to defend a right in court.",
           "Messages from the «Contact us» page: deleted 90 days after being handled and in any case within 365 days of receipt.",
           "In-app notifications: 365 days. Log of service emails sent: 90 days.",
@@ -255,6 +256,7 @@ export const EN: LegalI18nSet = {
         h: "Functional local storage",
         p: [
           "The theme preference (light/dark) is saved in the browser through localStorage with the key «onespec-theme». It is technical data that does not leave the device.",
+          "Whether the side menu is open or collapsed is saved in the browser through localStorage with the key «onespec-sidebar-collapsed» and in a technical cookie of the same name (one year), so the page opens straight away with the menu at the right width. It contains no personal data and does not require consent.",
         ],
       },
       {

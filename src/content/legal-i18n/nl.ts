@@ -62,7 +62,8 @@ export const NL: LegalI18nSet = {
         h: "Bewaartermijnen",
         p: [
           "Accountgegevens: gedurende de hele relatie, verwijderd binnen 30 dagen na het verzoek tot verwijdering.",
-          "Offerteaanvragen, activiteitenlogboek en beveiligingslogs: bewaard zolang de organisatie actief is op het platform; er is momenteel geen geplande automatische verwijdering van deze gegevens, die op verzoek worden verwijderd volgens de procedure in de sectie ‘Rechten van de betrokkene’.",
+          "Offerteaanvragen en gegevens van de klanten van de organisatie: bewaard zolang de organisatie actief is op het platform en op verzoek verwijderd volgens de procedure in de sectie ‘Rechten van de betrokkene’.",
+          "Activiteitenlogboek en beveiligingslogs: automatisch verwijderd na 730 dagen (24 maanden). Controles van het btw-nummer via VIES: 400 dagen, behalve die waarop een offerte met 0 % intracommunautaire btw berust; die worden met de offerte bewaard. Betalingsgebeurtenissen van Stripe: 90 dagen. Gebruikstellers (PDF, WhatsApp, showroom): 400 dagen. Vingerafdrukken van kaarten die de gratis proefperiode al hebben gebruikt: 1095 dagen (3 jaar).",
           "Supporttickets: gesloten tickets worden met berichten, interne notities en bijlagen automatisch verwijderd 730 dagen (24 maanden) na de laatste activiteit; opgeloste tickets zonder verdere reactie sluiten vanzelf na 7 dagen; geüploade maar nooit verzonden bestanden worden na 24 uur verwijderd. Deze termijn dient om eventuele geschillen over de verleende ondersteuning af te handelen en een recht in rechte te verdedigen.",
           "Berichten van de pagina ‘Contact’: verwijderd 90 dagen na afhandeling en in elk geval binnen 365 dagen na ontvangst.",
           "Meldingen in de applicatie: 365 dagen. Logboek van verzonden service-e-mails: 90 dagen.",
@@ -255,6 +256,7 @@ export const NL: LegalI18nSet = {
         h: "Functionele lokale opslag",
         p: [
           "De themavoorkeur (licht/donker) wordt in de browser opgeslagen via localStorage met de sleutel ‘onespec-theme’. Het is een technisch gegeven dat het apparaat niet verlaat.",
+          "De keuze om het zijmenu open of ingeklapt te houden wordt in de browser opgeslagen via localStorage met de sleutel ‘onespec-sidebar-collapsed’ en in een technische cookie met dezelfde naam (één jaar), zodat de pagina meteen opent met het menu in de juiste breedte. Het bevat geen persoonsgegevens en vereist geen toestemming.",
         ],
       },
       {
